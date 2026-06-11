@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FIFA Live Match</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-950 text-white">
+
+<!-- 🔥 Banner Ad -->
+<div class="w-full bg-yellow-400 text-black text-center py-2 font-bold">
+  Banner Ad Space (Adsterra / AdSense here)
+</div>
+
+<!-- Header -->
+<header class="text-center py-6">
+  <h1 class="text-3xl font-bold text-green-400">
+    ⚽ FIFA Live Match Hub
+  </h1>
+  <p class="text-gray-400">Live matches & highlights</p>
+</header>
+
+<!-- Main Container -->
+<div class="max-w-5xl mx-auto p-4 grid md:grid-cols-3 gap-4">
+
+  <!-- Video Section -->
+  <div class="md:col-span-2 bg-gray-900 p-4 rounded-xl shadow-lg">
+
+    <h2 class="text-xl font-bold mb-3">Live / Highlight Match</h2>
+
+    <div class="aspect-video">
+      <iframe 
+        class="w-full h-full rounded-xl"
+        src="https://www.youtube.com/embed/VIDEO_ID"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <p class="text-gray-400 mt-2 text-sm">
+      Replace VIDEO_ID with YouTube match link ID
+    </p>
+
+  </div>
+
+  <!-- Sidebar -->
+  <div class="bg-gray-900 p-4 rounded-xl">
+
+    <h3 class="font-bold mb-3 text-green-300">Upcoming Matches</h3>
+
+    <ul class="space-y-2 text-sm">
+      <li>🇧🇷 Brazil vs Argentina - 6:00 PM</li>
+      <li>🇫🇷 France vs Germany - 9:00 PM</li>
+      <li>🇪🇸 Spain vs Portugal - 11:00 PM</li>
+    </ul>
+
+    <!-- Popup Button -->
+    <button onclick="openAd()" 
+      class="mt-4 w-full bg-red-500 hover:bg-red-600 py-2 rounded-lg font-bold">
+      🔥 Open Special Offer
+    </button>
+
+  </div>
+
+</div>
+
+<!-- Popup Ad Modal -->
+<div id="popup" class="hidden fixed inset-0 bg-black/70 flex items-center justify-center">
+
+  <div class="bg-white text-black p-6 rounded-xl w-80 text-center">
+    
+    <h2 class="text-xl font-bold mb-2">🔥 Special Ad</h2>
+    <p class="text-sm mb-4">Your Adsterra / Affiliate ad here</p>
+
+    <button onclick="closeAd()" 
+      class="bg-red-500 text-white px-4 py-2 rounded">
+      Close
+    </button>
+
+  </div>
+
+</div>
+
+<!-- Script -->
+<script>
+function openAd() {
+  document.getElementById("popup").classList.remove("hidden");
+}
+
+function closeAd() {
+  document.getElementById("popup").classList.add("hidden");
+}
+</script>
+
+</body>
+</html>
